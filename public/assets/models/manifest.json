@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "description": "Register external rigged .glb/.gltf humanoid fighter models here by PartyId (e.g. \"bjp\": \"/assets/models/bjp.glb\"). Unlisted fighters use the in-engine SkinnedMesh humanoid rig cleanly without 404 requests.",
+  "models": {}
+}

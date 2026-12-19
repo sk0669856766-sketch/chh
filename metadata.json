@@ -1,0 +1,6 @@
+{
+  "name": "Chunav Akhada: 1v1 Dangal",
+  "description": "Friendly satirical 1v1 party fighting arena with Tournament Brackets, Local 2P, Online/Localhost WebSocket rooms, and Custom Sound FX Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
